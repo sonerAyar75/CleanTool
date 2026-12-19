@@ -1,5 +1,7 @@
 # CleanTool – AutoCAD cleanup and wall-trim tools
 
+> **This repository is archived.** CleanTool is now part of TTTools, a package of AutoCAD tools. Development continues there; this version is no longer maintained.
+
 CleanTool is an AutoCAD 2025/2026 (.NET 8) plug-in with two independent tools:
 
 | Tool | Command | What it does |
